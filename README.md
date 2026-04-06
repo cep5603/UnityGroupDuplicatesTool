@@ -6,38 +6,27 @@ Small Unity tool for grouping duplicate GameObjects in the active scene hierarch
 
 ### Group your dupes!
 
-This tool adds a toolbar tool for grouping together cloned gameobjects in a scene, to free up hierarchy space.
-
+This tool adds a toolbar tool for grouping together cloned gameobjects in a scene. The purpose of this is to free up hierarchy space and help keep things organized.
 - Only groups root objects
-
 - Active scene only
 
+---
 
+### Example:
 
 For instance, you may have a scene with many duplicated objects, like this:
-
 - MyObject
-
 - MyObject (1)
-
 - MyObject (1)
-
 - MyObject (3)
-
 - MyObject (2)
 
 The tool will group all of them, like so:
-
 - Group - MyObject
-  
   - MyObject
-  
   - MyObject (1)
-  
   - MyObject (1)
-  
   - MyObject (3)
-  
   - MyObject (2)
 
 ---
