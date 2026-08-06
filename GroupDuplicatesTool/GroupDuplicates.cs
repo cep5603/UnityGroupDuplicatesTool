@@ -83,8 +83,8 @@ namespace GroupDuplicatesTool
                 if (groupObject == null)
                     continue;
 
-                // Move all root duplicates to group (roots bottom -> top so Undo goes top -> bottom)
-                foreach (GameObject obj in goPair.Value.OrderByDescending(o => o.transform.GetSiblingIndex()))
+                // Move all root duplicates to group (roots top -> bottom so children keep original order; undo restores correctly still)
+                foreach (GameObject obj in goPair.Value.OrderBy(o => o.transform.GetSiblingIndex()))
                 {
                     if (obj == null || obj.transform.parent == groupObject.transform)
                         continue;
